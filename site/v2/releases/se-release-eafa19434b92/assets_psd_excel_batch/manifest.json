@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-eafa19434b92",
+  "toolKey": "assets_psd_excel_batch",
+  "createdAt": "2026-12-13T11:02:53.985Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "assets-psd-excel-batch/index.html",
+    "styles": [
+      "assets-psd-excel-batch/styles.css"
+    ],
+    "scripts": [
+      "assets-psd-excel-batch/app.js"
+    ],
+    "workers": [
+      "assets-psd-excel-batch/worker.js"
+    ]
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-eafa19434b92:assets_psd_excel_batch",
+      "wrappedKey": "RKQLy6HYKj3LCdpoRrJirZGhyxCYXf2dOoEIqQ/Ak32hAv4KsWKZgVOJ+ZEw5J+eyi9mLj+jCpsnS3Y5ttdRpdgAs5P0QhDMPc+i+VZpOeh6AoxR3B/D5qPWzHXQj7sSUJYavxYjT/pSLpyObvBKp6+jrtyHeucPmVs3y4L6dDhM9SUagv6k9AFEF5B+gt26Am5PH1Gqe7kT8No8P8fiyZDOc9bFYguLihZRqZqp1DNuJDkn1RNjTMepBJsPy5f4TpUej5qTCKfyqiAFxvSUkR1kY+D7xzJS+nVOMOUingBP+JSJWN1l2eSvrz0Gn0fDQIwQHt24XPYTgedq3IAQPHrxyKggf3S0QyAxyhldbu81yh0AXIsy73T+xTZPsyksrBuLYvXczLQ8AMVe0UW9oJdTxWweBOWNnU9LBeR8lrb4AjxWJFGCKUctFyDSHd0xkosDjXWEhvnzSNUTd5xowDiD7IBHtQFTMZeGQ2Fm3tOwZaY574MP2CUXKgsmB1FO"
+    }
+  ],
+  "routes": {
+    "assets-psd-excel-batch/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-16f05c067805428504b4",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 8672,
+          "sha256": "16f05c067805428504b416cd8d18f9f633c88214fdf16d3ba3e1c1af631d5d93",
+          "cipherPath": "cipher/d38b3a42182dffa33f353aded37924cb29c3f80632613642d72adee338e3a885.bin",
+          "cipherSha256": "d38b3a42182dffa33f353aded37924cb29c3f80632613642d72adee338e3a885",
+          "iv": "FgFSAqkqsQsLhwii",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "assets-psd-excel-batch/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-c5589176aa3144e996e9",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 10604,
+          "sha256": "c5589176aa3144e996e9979fb24b95360c93ffdc4210fff61829a1724afb3337",
+          "cipherPath": "cipher/f94301a8d145f04abc8ef8f7f1ff86926727da407c55befa10dac7eb9d612639.bin",
+          "cipherSha256": "f94301a8d145f04abc8ef8f7f1ff86926727da407c55befa10dac7eb9d612639",
+          "iv": "kcV+wMhbEKCBpMI3",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "assets-psd-excel-batch/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-a21ce54728a8558357b6",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 84260,
+          "sha256": "a21ce54728a8558357b649c5f8ca6aa4276eabd775a2a6ef635f16ca6c03bacb",
+          "cipherPath": "cipher/5e2f8e8bbead51f86563ee0d1e711b93236b688002aa50c0a2903babfac8b34e.bin",
+          "cipherSha256": "5e2f8e8bbead51f86563ee0d1e711b93236b688002aa50c0a2903babfac8b34e",
+          "iv": "he6NMz/KvZNN107B",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "assets-psd-excel-batch/worker.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-003e711f6efaaeffdbe2",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 30222,
+          "sha256": "003e711f6efaaeffdbe26ac7d0ba833089e95dc4cbc53c63ee7c9a2619b3048a",
+          "cipherPath": "cipher/22267a712fb902e733f46d56efd3722a8d53e170484c1f0be3eaa897105d1a9f.bin",
+          "cipherSha256": "22267a712fb902e733f46d56efd3722a8d53e170484c1f0be3eaa897105d1a9f",
+          "iv": "feKB38dLgFFzQVjl",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "assets-psd-excel-batch/worker.vendor.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-be19344cdf72095afaaa",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 781720,
+          "sha256": "be19344cdf72095afaaaa1f8c3883285d773a6091e7a6a8c1803f1d0c06582cc",
+          "publicPath": "public/assets-psd-excel-batch/worker.vendor.js"
+        }
+      ]
+    },
+    "assets-psd-excel-batch/vendor/THIRD_PARTY_NOTICES.md": {
+      "mime": "text/markdown; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-b58b733817dda4471c91",
+          "kind": "vendor",
+          "mime": "text/markdown; charset=utf-8",
+          "bytes": 438,
+          "sha256": "b58b733817dda4471c919a7f58fde0adeacba7826ee77f54486dfc0d882606c1",
+          "publicPath": "public/assets-psd-excel-batch/vendor/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-dd0b86c8a91d0b46f181",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 101878,
+          "sha256": "dd0b86c8a91d0b46f1811583ea16ca6f861f6ff153694dbda9effd1cfa10f5d7",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "mEBLBCeZbBERl9FTKL+tYp65Sq58KMEwxrTg7lg8xUozTh6m4hn/Cexw881OQiS5n+Qd7vaRH6ToGOjxK+bDvQ=="
+  }
+}

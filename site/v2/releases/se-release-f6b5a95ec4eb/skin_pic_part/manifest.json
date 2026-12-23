@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-f6b5a95ec4eb",
+  "toolKey": "skin_pic_part",
+  "createdAt": "2026-12-23T12:09:52.687Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "psd-layer-split/index.html",
+    "styles": [
+      "psd-layer-split/styles.css"
+    ],
+    "scripts": [
+      "font-adjustment-local/vendor/jweixin-1.6.0.js",
+      "fetch-522-retry.js",
+      "psd-layer-split/app.js"
+    ],
+    "workers": [
+      "psd-layer-split/psd-worker.js"
+    ]
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-f6b5a95ec4eb:skin_pic_part",
+      "wrappedKey": "YY15m7SmWHFcDfpnM3JJU93wa2YMs8tbvN258UcB5BmlkieNsGOt7lTxBQlhVQQglkH2t+ch8cBGY8pZdor5aloQ2ySP2X+6eHcapzyNDSwBySKurWrVX49XT+S/h4FzTUeBbQP3jtase+S2hzZQff1r8m/wg1L0TLhqfGu5g2FZMQEuzIO4hRq0jatS550OMdcHCZ/WipM6Ns/sjDhb0ZKUYKw33MfCxQQhH5lDonxe3Vog39Wqn2/5VB7ioA1StSdVDgjbRSK0SQrfb86cE292fzhmnKEMZVEWbCcRxCDfhQ+LDomFHS8khMNF1Kd0rlrsKsPOThBHfTUxeg1si7CDtf35SzTG8ukDXAK4Sun4FnyNIW0SEnFCppjxNnCUVaEstFrocktGzjgCzBqqgKZr+5KSazMcsKQBdIRi8TXJWy44QDHNUoFDv8vTnvAcpm5E/bzPjb4DgXxq7Z8+JSpe/9QYvD8htaTNU4qu38xCXvRS5+LGRLDMiRqOpFPJ"
+    }
+  ],
+  "routes": {
+    "fetch-522-retry.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-410b453e32b62bb60609",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 5641,
+          "sha256": "410b453e32b62bb606096b6f6646a2463235c7dd9345df7034732782ade9013e",
+          "cipherPath": "cipher/527305df7e348def0f6b0228709b28b9716be8dd874c6a51eeced64967575de6.bin",
+          "cipherSha256": "527305df7e348def0f6b0228709b28b9716be8dd874c6a51eeced64967575de6",
+          "iv": "Rf51QtMN7K8KF0Zf",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "psd-layer-split/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-382ad7a09d7f55953f0c",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 5394,
+          "sha256": "382ad7a09d7f55953f0cf27810b7fc44779921bde8ab7ad969b80c5642a5debb",
+          "cipherPath": "cipher/9c08aed04c846382c1d0a5663f5dbc23b4cc2e6c684fe57df5889ee4f180b1b1.bin",
+          "cipherSha256": "9c08aed04c846382c1d0a5663f5dbc23b4cc2e6c684fe57df5889ee4f180b1b1",
+          "iv": "3wyLNXY+853DFRCG",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "psd-layer-split/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-cbfba9786a46c29c5dd1",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 9164,
+          "sha256": "cbfba9786a46c29c5dd1c6ef39b7c2298f0a46117a15e0d1214eb3bc15916f71",
+          "cipherPath": "cipher/f7a356f282ead74dac8fc25aca2e66a7c1621b6a3463b3f6c94547c5f01bea66.bin",
+          "cipherSha256": "f7a356f282ead74dac8fc25aca2e66a7c1621b6a3463b3f6c94547c5f01bea66",
+          "iv": "zopJkEXjF6EPjNng",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "psd-layer-split/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-179894851dc1f1ac49c4",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12352,
+          "sha256": "179894851dc1f1ac49c4bda0709fac85ab194183a97c87c5b0243682634160e4",
+          "cipherPath": "cipher/5587f06865d6d7c642c868215a234773271256bdb9a1f81e51c7f72fe93ab8ea.bin",
+          "cipherSha256": "5587f06865d6d7c642c868215a234773271256bdb9a1f81e51c7f72fe93ab8ea",
+          "iv": "cl+LFhFc6HB8+loK",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "psd-layer-split/psd-worker.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-6da264c178aa88d5a1a7",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 8588,
+          "sha256": "6da264c178aa88d5a1a774fe1eac8d6f2e32c0063bd68e3f98e49500e1d05cd8",
+          "cipherPath": "cipher/ab2953938dfbff3bb651b4eca98fac6f2917d0dfcbddb5b7ffcdedd9da8350a4.bin",
+          "cipherSha256": "ab2953938dfbff3bb651b4eca98fac6f2917d0dfcbddb5b7ffcdedd9da8350a4",
+          "iv": "09OydYO0N24Z1qjM",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "psd-layer-split/psd-worker.vendor.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-5e1e9c04a92ee585f43e",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 335174,
+          "sha256": "5e1e9c04a92ee585f43eca84096fd1410a4bbd3574f5e48ae87a20b0172de412",
+          "publicPath": "public/psd-layer-split/psd-worker.vendor.js"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/jweixin-1.6.0.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-0f17c4f7daf51a49a962",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12938,
+          "sha256": "0f17c4f7daf51a49a9627714ad2da6c037352442699ba8ceca68b7c6dc0b1dba",
+          "publicPath": "public/font-adjustment-local/vendor/jweixin-1.6.0.js"
+        }
+      ]
+    },
+    "psd-layer-split/vendor/THIRD_PARTY_NOTICES.md": {
+      "mime": "text/markdown; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-a2f5cd88ce4c80d3ea37",
+          "kind": "vendor",
+          "mime": "text/markdown; charset=utf-8",
+          "bytes": 8236,
+          "sha256": "a2f5cd88ce4c80d3ea3780f13452dfe0e503e957abdecd075b5f3787ee9b9dc9",
+          "publicPath": "public/psd-layer-split/vendor/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-7baaef05dcb6a154199a",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 103019,
+          "sha256": "7baaef05dcb6a154199a295945eeef5e1cb0c822b9e64f7ac614d67b749f1195",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "LlWwnl7eKaG4BWfLm/cShRRfviKbJ/AJ6FhlGUyJMijmLLq+M5SadWP//dxzad/a0eVmtuNq1bs+rOxTgS7Fkw=="
+  }
+}

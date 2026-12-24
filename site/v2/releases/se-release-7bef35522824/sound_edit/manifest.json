@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-7bef35522824",
+  "toolKey": "sound_edit",
+  "createdAt": "2026-12-24T16:40:26.193Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "sound-edit/index.html",
+    "styles": [
+      "sound-edit/styles.css"
+    ],
+    "scripts": [
+      "font-adjustment-local/vendor/jweixin-1.6.0.js",
+      "video-sound-conversion/vendor/video-sound.vendor.js",
+      "sound-edit/app.js"
+    ],
+    "workers": [
+      "video-sound-conversion/vendor/ffmpeg.worker.js"
+    ]
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-7bef35522824:sound_edit",
+      "wrappedKey": "oyd6e0qt68NlSY7fPNRkDwb5mQP4g79ISO4F+j9qH4fF8whSWJ8v0Vg2lovb8HPelELq/lPjNCUeZqI5YUthdq7ZQ2McCUqDNR+KfIh3975nTPdE5e1oMEOlp+vbG7VTkMUEDHXwX5Xur+CDZhEqtLb3+EoWtTR2AehcS8NzrDim7r5qViDPTkkUAfQIo8FTV9NwEhHOetareAoVAXrkxE7pSG51dGSImyKQqMDQDefvgoAm2kemTUy8kCBS8Hwjuv+2OAmiJnM1mUpNpcmB2Fx6OIG2E79wc6XkYQDkCd+jQRN00Jgs8TapkO31Cv1eNotmGSzAJaKFM8MMyEgzmNQVdQEMQUYK0XFjTbpAJZN6V4/vrS9hCPh+9wAHX4obTXYTqS/vgIPOOvNAsMH4zqW2CJyyuNRn0y/ifSQOsChWVLMKcmBbbmq9bmBblJzntfcMWXPZKxRQkP74PQ413fYcAWzqkbMswgoF1/wzwlXTHuJbe+CQ432fPxl7CSCL"
+    }
+  ],
+  "routes": {
+    "sound-edit/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-ae7f1bdc3f69e96d2ffb",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 8474,
+          "sha256": "ae7f1bdc3f69e96d2ffb0960ea2ceb960f2151dfdbeb5dbd02d88777bcb27ba8",
+          "cipherPath": "cipher/e971865a3cedc360f117b402e2f2dc174d9aaea8a7fb7245b4288a08872d9de8.bin",
+          "cipherSha256": "e971865a3cedc360f117b402e2f2dc174d9aaea8a7fb7245b4288a08872d9de8",
+          "iv": "vzqixoiIEhklCn7R",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "sound-edit/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-5f7d33e02214f2ca1d3e",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 15069,
+          "sha256": "5f7d33e02214f2ca1d3e5b9d5614feb8c44172c0e82b7fc624d7efcecdf1daba",
+          "cipherPath": "cipher/a80277213f54b0f9fe0e281ff122474f8d33691f59cb0f830b6e0718f71c0ffb.bin",
+          "cipherSha256": "a80277213f54b0f9fe0e281ff122474f8d33691f59cb0f830b6e0718f71c0ffb",
+          "iv": "KoVohhlCJ06jXft7",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "sound-edit/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-27af94dc21aaaa17f687",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 59201,
+          "sha256": "27af94dc21aaaa17f687d2cfca94dc73813fe9b4c26b19cdea2dca758d122d05",
+          "cipherPath": "cipher/e60c1d241e0b366b0b187f29ec9cff8d2d63ce180bbb82e003d1e6bb70b9537a.bin",
+          "cipherSha256": "e60c1d241e0b366b0b187f29ec9cff8d2d63ce180bbb82e003d1e6bb70b9537a",
+          "iv": "jrrQ9IbNsPqbyGmH",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "video-sound-conversion/vendor/video-sound.vendor.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-4bcc71104dc7e2bebc8d",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 13404,
+          "sha256": "4bcc71104dc7e2bebc8dcc67dfcacbabae96dbb0d7f639b37afe3d60c1625224",
+          "publicPath": "public/video-sound-conversion/vendor/video-sound.vendor.js"
+        }
+      ]
+    },
+    "video-sound-conversion/vendor/ffmpeg.worker.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-16370a642e2bd09cc877",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 2511,
+          "sha256": "16370a642e2bd09cc877ad9c5b6684c5518f52a0cc6fddcc33ce595ceb6f148f",
+          "publicPath": "public/video-sound-conversion/vendor/ffmpeg.worker.js"
+        }
+      ]
+    },
+    "video-sound-conversion/vendor/ffmpeg-core.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-67a48f11645f85439f3f",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 111804,
+          "sha256": "67a48f11645f85439f3fde4f2119042c16b374b910206b7a7a24f342e28dcae3",
+          "publicPath": "public/video-sound-conversion/vendor/ffmpeg-core.js"
+        }
+      ]
+    },
+    "video-sound-conversion/vendor/ffmpeg-core.wasm": {
+      "mime": "application/wasm",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-9f57947a5bd530d8f00c",
+          "kind": "vendor",
+          "mime": "application/wasm",
+          "bytes": 32232419,
+          "sha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7",
+          "publicPath": "public/video-sound-conversion/vendor/ffmpeg-core.wasm"
+        }
+      ]
+    },
+    "video-sound-conversion/vendor/THIRD_PARTY_NOTICES.md": {
+      "mime": "text/markdown; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-2b76bd18daf1908ec5e5",
+          "kind": "vendor",
+          "mime": "text/markdown; charset=utf-8",
+          "bytes": 2921,
+          "sha256": "2b76bd18daf1908ec5e5ac37f567cffcf5197c7f299a2f8f34aa3e02a43908f1",
+          "publicPath": "public/video-sound-conversion/vendor/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/jweixin-1.6.0.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-0f17c4f7daf51a49a962",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12938,
+          "sha256": "0f17c4f7daf51a49a9627714ad2da6c037352442699ba8ceca68b7c6dc0b1dba",
+          "publicPath": "public/font-adjustment-local/vendor/jweixin-1.6.0.js"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-7baaef05dcb6a154199a",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 103019,
+          "sha256": "7baaef05dcb6a154199a295945eeef5e1cb0c822b9e64f7ac614d67b749f1195",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "yK/1ezx3rwn19n77VQC5hqS1ZhF7bBQVruxxgqR2eLeFWyC4+q+u9VLXZr4ZyHpBq3X3ExX95g7IuAy/MRPe0g=="
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-7bef35522824",
+  "toolKey": "skin_keyboard_simplify",
+  "createdAt": "2026-12-24T16:40:26.211Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "skin-keyboard-simplify/index.html",
+    "styles": [
+      "skin-keyboard-simplify/styles.css"
+    ],
+    "scripts": [
+      "font-adjustment-local/vendor/jweixin-1.6.0.js",
+      "skin-keyboard-simplify/app.js"
+    ],
+    "workers": [
+      "skin-keyboard-simplify/compression-worker.js"
+    ]
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-7bef35522824:skin_keyboard_simplify",
+      "wrappedKey": "DL9wCoUzEMuxucYlYAM/OAhvSzsXcE9K8T+wOoo97XPDKy1mnxvkgcAaFxE/rRnEhjDUOOggzI03BoL0DsNNlXPniV8uN+KvZGuX20V2TNpOW3pJSoXRklsQvWAdkRQFA99qcbTld6u3wCbUbBXEJXdsmiWFzIv2JBoSof0AHdAspg+cOVMop+19E+ru/9al+EQj7BMGVZc78eZF2qFs3zW2M+45wtqJ6S+NWgFQtEHDmo1ENd/AF58vEvpDALQe5bL1488B0+qTkeMV8l+77EFvRSvlCDIqWQjzJxwYiwn67dw3HAQK5VlkJsJEG/BCH3H+onULiyo89jCiCNWD0R+G+5CzPwd21BLJLVwaWQSG6+m4V/SjwcEkNQReHpzDwt9d0kqqJgpFmWTWS7Pq6CAOJrHzJgdNpvnVE90VPKIA10n1YoVaOao4/P/WZXoOXJKa7KDKiQ2HtkTZvgTnFl5jxpcLLhV5Y8PNwzdNF44lnU818TNu6XNs0bYebMVD"
+    }
+  ],
+  "routes": {
+    "skin-keyboard-simplify/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-b464564cbb76f45e299e",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 4308,
+          "sha256": "b464564cbb76f45e299e2f1483806e71db94b1a96ed14eed10c6a998bcd743e4",
+          "cipherPath": "cipher/e6cfe65b505682eac5a5d1db93a53c73a73f37b1db8fa735f4cc58540fd3945e.bin",
+          "cipherSha256": "e6cfe65b505682eac5a5d1db93a53c73a73f37b1db8fa735f4cc58540fd3945e",
+          "iv": "fQJv3XW9MHHrP/HI",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "skin-keyboard-simplify/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-3037d6835cb7d70c2b87",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 6984,
+          "sha256": "3037d6835cb7d70c2b877ab4e8c7ea27aad6be71e814f66f66e5f2464b929c81",
+          "cipherPath": "cipher/77c7a07af4c686041ab0628df5bee2c1a5594b4a3840713fc0190a7b171ca98a.bin",
+          "cipherSha256": "77c7a07af4c686041ab0628df5bee2c1a5594b4a3840713fc0190a7b171ca98a",
+          "iv": "ueewGh7DQ5bl8K50",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "skin-keyboard-simplify/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-1071922532642a647120",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 17262,
+          "sha256": "1071922532642a64712066f54cc150fafb6925909f85edda5a5cee0a5e8dfbd3",
+          "cipherPath": "cipher/f4d67b7e2496a3231d1cb6fa13f83c38e78a4373e7d09d7ca0be3023cdb2a055.bin",
+          "cipherSha256": "f4d67b7e2496a3231d1cb6fa13f83c38e78a4373e7d09d7ca0be3023cdb2a055",
+          "iv": "38uSAC/paMEU36S/",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "skin-keyboard-simplify/compression-core.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-173607e42072a6bab187",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 60945,
+          "sha256": "173607e42072a6bab1875b01b5f3d79376f9394d0b0195974a6ce48584c1c05c",
+          "cipherPath": "cipher/b9ba3f5014ef845809cd23771c7226ffea82cd823994ef52d2cca1a1a359ac19.bin",
+          "cipherSha256": "b9ba3f5014ef845809cd23771c7226ffea82cd823994ef52d2cca1a1a359ac19",
+          "iv": "x7IT4IQVi18uDeAw",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "skin-keyboard-simplify/compression-worker.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-5799e5f2793b4dde2387",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 2579,
+          "sha256": "5799e5f2793b4dde2387877e8679e3d11bf94442d79b5d1ab0388fd8547a358c",
+          "cipherPath": "cipher/efb1cc9b3a127b06010b2bc4e774e779f45dde9c4aa8d41e017bf3cf98ab305f.bin",
+          "cipherSha256": "efb1cc9b3a127b06010b2bc4e774e779f45dde9c4aa8d41e017bf3cf98ab305f",
+          "iv": "PtPDGfsWbF5yPs/e",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "skin-keyboard-simplify/compression-worker.vendor.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-8f196903b77e91219eff",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 64650,
+          "sha256": "8f196903b77e91219eff557f0bd0270dab8e58e4a646c8435c4ec8eb72b1be4c",
+          "publicPath": "public/skin-keyboard-simplify/compression-worker.vendor.js"
+        }
+      ]
+    },
+    "skin-keyboard-simplify/vendor/THIRD_PARTY_NOTICES.md": {
+      "mime": "text/markdown; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-3a159f5e0a31534e4d91",
+          "kind": "vendor",
+          "mime": "text/markdown; charset=utf-8",
+          "bytes": 601,
+          "sha256": "3a159f5e0a31534e4d912e2ce8b390c987baf4abfec58be80f2d769df2cc8c89",
+          "publicPath": "public/skin-keyboard-simplify/vendor/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/jweixin-1.6.0.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-0f17c4f7daf51a49a962",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12938,
+          "sha256": "0f17c4f7daf51a49a9627714ad2da6c037352442699ba8ceca68b7c6dc0b1dba",
+          "publicPath": "public/font-adjustment-local/vendor/jweixin-1.6.0.js"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-7baaef05dcb6a154199a",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 103019,
+          "sha256": "7baaef05dcb6a154199a295945eeef5e1cb0c822b9e64f7ac614d67b749f1195",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "nYHCj4sofiJe/H/7cR6I1UxshvxNXPf7eQrlB4TmL/eyGQ8sRO/n9HJABe8jBgSuuiOBC6Vn1pobPBWtZU/8Mg=="
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-ed4737359dcd",
+  "toolKey": "download_bridge",
+  "createdAt": "2026-12-24T02:37:57.050Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "download-bridge/index.html",
+    "styles": [
+      "download-bridge/styles.css"
+    ],
+    "scripts": [
+      "font-adjustment-local/vendor/jweixin-1.6.0.js",
+      "download-bridge/app.js"
+    ],
+    "workers": []
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-ed4737359dcd:download_bridge",
+      "wrappedKey": "F7dQ4v2jfFiBEfbfkYnYUFKtyBIcM12oSYYZmxpjEl7v0TkkW4heY/Eb2WjJmZyqjTo4rEoxMN21bx39PLNxsaqExoI3NSQL+4Ozo119zcKOdp9S3NNIqn6KyVf+W0epr4Hgk/qe77byn7A6KrY3iOZwOHVybEPq7K4LNrcfyMBdhsWUlg/QtwBUgk1cEXi9XETb07muDSyHZQTxyZOaYpJJ1mmMlt7uxGrGnkTAdvknYNHLhTo6d1bqFX1mFT7xNJ82eDfD4cDZuQZFkK7Xssa99PFQGxA/7UvmWDHrr8Cx71ttgbf1d4d2a32ZPr2HIYogqY6GLGcKC3mDeoJjnnpPY/uJxzD7+JoarmMoCMj25QgdofKwq6/wFy+8fvb/h4qnWUaX0r0h5RkWfKm/ZMsfXyNH+VWB70mvamSwbaAjOMJ+LwSIZOKJ15wjHQHwLPf+Xu2v7uG5C5o/hHtfnAjT/7ee32SF1KKtWel3kEUkPRI5euNBN7YC9UBFKrcK"
+    }
+  ],
+  "routes": {
+    "download-bridge/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-449c31c81a347c2d2dc1",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 892,
+          "sha256": "449c31c81a347c2d2dc1e1bd71aa21498408b6f501e5579b1a7aac328048bdfd",
+          "cipherPath": "cipher/31c45f46711886a0ca72ef1028cd953516787dad4155cd18701e18af61787221.bin",
+          "cipherSha256": "31c45f46711886a0ca72ef1028cd953516787dad4155cd18701e18af61787221",
+          "iv": "qSaMVP9BZcKh83lk",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "download-bridge/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-f22141278f2eca3e6a9c",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 1179,
+          "sha256": "f22141278f2eca3e6a9ccb360ae3a66474c4d42405d21c7e8a870c0d94b11421",
+          "cipherPath": "cipher/7d5bf1a31daf8974b6421a940a97e3aa83fa94b1e4deb71cba7b36010f976b5d.bin",
+          "cipherSha256": "7d5bf1a31daf8974b6421a940a97e3aa83fa94b1e4deb71cba7b36010f976b5d",
+          "iv": "GkaopMZvOvxFoknV",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "download-bridge/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-41e2cf1da2278eb01734",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 75354,
+          "sha256": "41e2cf1da2278eb01734b0f91c5c60df61772dfc8ba37c292519226d3031c8c0",
+          "cipherPath": "cipher/ae4ea98689b490af6108461661231899a154a8cd00dc104947107d1a263d8f4d.bin",
+          "cipherSha256": "ae4ea98689b490af6108461661231899a154a8cd00dc104947107d1a263d8f4d",
+          "iv": "yGmx0jL6uulY270R",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/jweixin-1.6.0.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-0f17c4f7daf51a49a962",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12938,
+          "sha256": "0f17c4f7daf51a49a9627714ad2da6c037352442699ba8ceca68b7c6dc0b1dba",
+          "publicPath": "public/font-adjustment-local/vendor/jweixin-1.6.0.js"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-7baaef05dcb6a154199a",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 103019,
+          "sha256": "7baaef05dcb6a154199a295945eeef5e1cb0c822b9e64f7ac614d67b749f1195",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "jfo0CEztKcYkzyrQ2hpvOdY6sIOHvmKCvUF/1Wj78rvFP3qHTY2DfXi/IkC0bK94ATuZ4eO2mxvaCjeEWGFzew=="
+  }
+}

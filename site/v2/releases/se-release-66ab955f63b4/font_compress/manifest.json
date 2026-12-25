@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-66ab955f63b4",
+  "toolKey": "font_compress",
+  "createdAt": "2026-12-25T10:26:22.597Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "font-compress-local/index.html",
+    "styles": [
+      "font-compress-local/styles.css"
+    ],
+    "scripts": [
+      "fetch-522-retry.js",
+      "font-adjustment-local/vendor/jweixin-1.6.0.js",
+      "font-compress-local/app.js"
+    ],
+    "workers": [
+      "font-compress-local/font-compress.worker.js",
+      "font-marker-local/marker.worker.js"
+    ]
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-66ab955f63b4:font_compress",
+      "wrappedKey": "HL9cXHWK0U6oglBBiiZEnCGzg5kLgsonWCCVoaP2lmfvMoZjAmyuONymjiwkpVymXuC5QYCisRDASn2qUzVEHFGp/SrQS3Ok74crLPf8XowHOR69a583Ck/jdy9sKZLi49Z2K1NQKpbdl8zchjgiAewMJ2bYoOxmXayd5WhLb5iu1JDoV/rqvEByvSuQh9vhJ123HHYGUhuywYEZ/tMV+gq+aSuS+ZFkQ5i/kZt7x+8jbRmD+3qhw80w3oqhzj1GkW6ZQs4GaWE0nPoHBbKlpYffRgHuuYrteAZWl7wN20DB1B1HBXECsfXZODc4bukgaB5qhJWmHiTPsDj6crMcr3BNX4LLCA6RACbe6P/MQWVo5PDsGDCq2Eq+ZeLcsBV6uQiOrKllowSW4PH4CiHMb3P4HRpD29UZOkFFlQFISPJc62I8zI0sXLWujVZoqcznyceyq8J23NZzgdKOaWi5uWOrbJjqp6ETlIq5owV9VjxXJZj1YNbTHtJHOjz+w9sf"
+    }
+  ],
+  "routes": {
+    "fetch-522-retry.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-410b453e32b62bb60609",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 5641,
+          "sha256": "410b453e32b62bb606096b6f6646a2463235c7dd9345df7034732782ade9013e",
+          "cipherPath": "cipher/12749fa3ddf03a87183f6e4c2e4654ae8024bfa8fce9bc276a6e44e0ea2b036d.bin",
+          "cipherSha256": "12749fa3ddf03a87183f6e4c2e4654ae8024bfa8fce9bc276a6e44e0ea2b036d",
+          "iv": "73mnsZeCB+4p9OJk",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-marker-local/marker.worker.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-ab8a9f47eddb56197b4a",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 100674,
+          "sha256": "ab8a9f47eddb56197b4a0f458fbeb00315d29c2b1bf9d725ff6ac2e8024b8046",
+          "cipherPath": "cipher/0fa3d2712e0c98fe5794be89e3325ec2db0c425e7d9f88fb077cdee9cd1d01ae.bin",
+          "cipherSha256": "0fa3d2712e0c98fe5794be89e3325ec2db0c425e7d9f88fb077cdee9cd1d01ae",
+          "iv": "+xd4TYaHBGU9iRbw",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-marker-local/font-marker.vendor.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-cb0ff8c3d8992a289c0f",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 58322,
+          "sha256": "cb0ff8c3d8992a289c0fd2fd1223a66cd2334cb0722c2ee1ab4046c0355701d0",
+          "publicPath": "public/font-marker-local/font-marker.vendor.js"
+        }
+      ]
+    },
+    "font-compress-local/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-7ed0fccacb1df0707900",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 7488,
+          "sha256": "7ed0fccacb1df0707900af3fa1b8069011c8ec3299f07ae0c44cd2ea14acd1cf",
+          "cipherPath": "cipher/0c81fe731d8f5c966f288a0c67b7367beb4c749ced47547db490a8f030c0cf81.bin",
+          "cipherSha256": "0c81fe731d8f5c966f288a0c67b7367beb4c749ced47547db490a8f030c0cf81",
+          "iv": "w9tGUc6yhUXtT0Qi",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-9c7e25395f9b9f18da50",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 10954,
+          "sha256": "9c7e25395f9b9f18da501833822552b0d23f9bb011d93a0b835859dc7d8c8bca",
+          "cipherPath": "cipher/e864bda15c810a6de3471b5e73940a13ee203637ed0ed36fc05391c5602f13ba.bin",
+          "cipherSha256": "e864bda15c810a6de3471b5e73940a13ee203637ed0ed36fc05391c5602f13ba",
+          "iv": "A3fhtb52vzkoMX82",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-07d1c5842a3a1bb0fded",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 67790,
+          "sha256": "07d1c5842a3a1bb0fdedeba679ecf0576551a434f99356ee54bf84756f48b03d",
+          "cipherPath": "cipher/ed13af56bcb1fbc09c4ec2bf110d25fdb498dc3b012cfcc974b19a68ad92f790.bin",
+          "cipherSha256": "ed13af56bcb1fbc09c4ec2bf110d25fdb498dc3b012cfcc974b19a68ad92f790",
+          "iv": "TA5sWJRvSlQ3rFTJ",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/font-compress.worker.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-f5a8d97ca156ee7f161d",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 10069,
+          "sha256": "f5a8d97ca156ee7f161db535465f8dda5bd166cb1cace21c25f10cc2b73dcad2",
+          "cipherPath": "cipher/eeb1e5172ea955eaca88fc459126b5183b2f0dcd2291fa964b91ce47611ff096.bin",
+          "cipherSha256": "eeb1e5172ea955eaca88fc459126b5183b2f0dcd2291fa964b91ce47611ff096",
+          "iv": "AxZXcmJNRLIeC2Kw",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/font_compress_processor.py": {
+      "mime": "text/x-python; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-e507f1ece470a5461381",
+          "kind": "owned",
+          "mime": "text/x-python; charset=utf-8",
+          "bytes": 26132,
+          "sha256": "e507f1ece470a5461381a170cde8eaff24be6b13aa9299e7d984b3dda13da6c6",
+          "cipherPath": "cipher/32046a74c7eceff66aa443ed9b2eccff26450abd327a5ce1e46e70c00f2c867f.bin",
+          "cipherSha256": "32046a74c7eceff66aa443ed9b2eccff26450abd327a5ce1e46e70c00f2c867f",
+          "iv": "eDWDNCepX+1awCY0",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/bare_cff_adapter.py": {
+      "mime": "text/x-python; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-8b8546f58a131442bf49",
+          "kind": "owned",
+          "mime": "text/x-python; charset=utf-8",
+          "bytes": 65785,
+          "sha256": "8b8546f58a131442bf49de25c2a115e8fce63db42dca42c4a4d27366bf77b327",
+          "cipherPath": "cipher/2add1bc244545f1c9cf9651efaf1321d1c24960de213559e4ec563453489de8e.bin",
+          "cipherSha256": "2add1bc244545f1c9cf9651efaf1321d1c24960de213559e4ec563453489de8e",
+          "iv": "E4bKQE0wXEHBYsBq",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/charsets/ascii.txt": {
+      "mime": "text/plain; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-5d8636185ebbf196ee92",
+          "kind": "owned",
+          "mime": "text/plain; charset=utf-8",
+          "bytes": 665,
+          "sha256": "5d8636185ebbf196ee9280786ab5b6c450923a81b1a14c3f935d268941b99b3d",
+          "cipherPath": "cipher/1591b013d9060cf1b233b6d19f876620929f7fc68fe5db4b2f9857becc9fe6d5.bin",
+          "cipherSha256": "1591b013d9060cf1b233b6d19f876620929f7fc68fe5db4b2f9857becc9fe6d5",
+          "iv": "d27RYCp5cKGCWCkV",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/charsets/basic_symbols.txt": {
+      "mime": "text/plain; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-d773f97850e61bffb94c",
+          "kind": "owned",
+          "mime": "text/plain; charset=utf-8",
+          "bytes": 18144,
+          "sha256": "d773f97850e61bffb94c9cf8fcd4e371f6b0b99c9481fbef294b67d3b6c1a4b1",
+          "cipherPath": "cipher/d29d4047aa5c2f435ea4fb5dd0f9ff2b3565432460d76ff2e13e750a44e6aaea.bin",
+          "cipherSha256": "d29d4047aa5c2f435ea4fb5dd0f9ff2b3565432460d76ff2e13e750a44e6aaea",
+          "iv": "/rzoHyVXplpvEsCt",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/charsets/gb2312_l1.txt": {
+      "mime": "text/plain; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-344e4411b1ccf34fb9ab",
+          "kind": "owned",
+          "mime": "text/plain; charset=utf-8",
+          "bytes": 26285,
+          "sha256": "344e4411b1ccf34fb9ab3ed85fb62804aeb1d137a3f6e5d3e0dd8a50387100e8",
+          "cipherPath": "cipher/94d7300e4b350b593f33f6d672f9707e552900a10bce9606108cd4c7f11571c9.bin",
+          "cipherSha256": "94d7300e4b350b593f33f6d672f9707e552900a10bce9606108cd4c7f11571c9",
+          "iv": "Jg0fnDhyt5nVUcOS",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/charsets/gb2312_all.txt": {
+      "mime": "text/plain; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-1bb7285bd36009a6c6da",
+          "kind": "owned",
+          "mime": "text/plain; charset=utf-8",
+          "bytes": 47341,
+          "sha256": "1bb7285bd36009a6c6dab2d8a20977659bd89328ba2c7c2def240e28109ad3fb",
+          "cipherPath": "cipher/56e962152fd135ed5e5e3577ff6b6fa21c48b3abc45067a71dd18d29913b5d9b.bin",
+          "cipherSha256": "56e962152fd135ed5e5e3577ff6b6fa21c48b3abc45067a71dd18d29913b5d9b",
+          "iv": "TWkM3pF+d0FsgJTI",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/charsets/big5_l1.txt": {
+      "mime": "text/plain; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-ec42e22f23522e4385c4",
+          "kind": "owned",
+          "mime": "text/plain; charset=utf-8",
+          "bytes": 38465,
+          "sha256": "ec42e22f23522e4385c4b0c6f711e7eb27faad5b1baefff75a78ed4ced7404e5",
+          "cipherPath": "cipher/a164202eb079e479aa6817a5b6fe6a605c56377400679f9b04d7fcb7bb6a5b8a.bin",
+          "cipherSha256": "a164202eb079e479aa6817a5b6fe6a605c56377400679f9b04d7fcb7bb6a5b8a",
+          "iv": "JmX7cHqE1iLSc414",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/charsets/big5_all.txt": {
+      "mime": "text/plain; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-4d750bf6248001b32b26",
+          "kind": "owned",
+          "mime": "text/plain; charset=utf-8",
+          "bytes": 95151,
+          "sha256": "4d750bf6248001b32b26ac19eb57392408189292145129f48c3568378acc6a8a",
+          "cipherPath": "cipher/32244c0d0365dc3c15cee5509a940c1f521e8f117d438aab2a199506febdff74.bin",
+          "cipherSha256": "32244c0d0365dc3c15cee5509a940c1f521e8f117d438aab2a199506febdff74",
+          "iv": "A4kwL5w74njMBNE8",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-compress-local/charsets/sc_tc_full.txt": {
+      "mime": "text/plain; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-ce44ad163e89edb4f37d",
+          "kind": "owned",
+          "mime": "text/plain; charset=utf-8",
+          "bytes": 126805,
+          "sha256": "ce44ad163e89edb4f37d588566f1b2d3e03eb6a03145f5c2515cd41baa4ecc45",
+          "cipherPath": "cipher/992d7affba30b6551933f7208f9c236f24279dee97adf76c203b613f85ca26d8.bin",
+          "cipherSha256": "992d7affba30b6551933f7208f9c236f24279dee97adf76c203b613f85ca26d8",
+          "iv": "IkWAvwwswn5KrWzn",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/runtime-assets.json": {
+      "mime": "application/json; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-8b06e5490a5607c1bdbc",
+          "kind": "vendor",
+          "mime": "application/json; charset=utf-8",
+          "bytes": 2422,
+          "sha256": "8b06e5490a5607c1bdbcfd5310499861d7a20e5229be7419868c49b6b1243a37",
+          "publicPath": "public/font-adjustment-local/vendor/runtime-assets.json"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/jweixin-1.6.0.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-0f17c4f7daf51a49a962",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12938,
+          "sha256": "0f17c4f7daf51a49a9627714ad2da6c037352442699ba8ceca68b7c6dc0b1dba",
+          "publicPath": "public/font-adjustment-local/vendor/jweixin-1.6.0.js"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/pyodide/pyodide.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-718d40f1c015dd25ec72",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 18597,
+          "sha256": "718d40f1c015dd25ec724cc8fc4e2325d6a45a92ae225121ff6953f224a16f72",
+          "publicPath": "public/font-adjustment-local/vendor/pyodide/pyodide.js"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/pyodide/pyodide.asm.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-1263f02b5b26099b9611",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 1074322,
+          "sha256": "1263f02b5b26099b96112378156f242dd98b39a8201ba7765e5fe3d455c5ce91",
+          "publicPath": "public/font-adjustment-local/vendor/pyodide/pyodide.asm.js"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/pyodide/pyodide.asm.wasm": {
+      "mime": "application/wasm",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-e2f4ee75b325e35eb31b",
+          "kind": "vendor",
+          "mime": "application/wasm",
+          "bytes": 8647684,
+          "sha256": "e2f4ee75b325e35eb31bfb8c613d4dd5098f5502c156a97847686875b5025480",
+          "publicPath": "public/font-adjustment-local/vendor/pyodide/pyodide.asm.wasm"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/pyodide/python_stdlib.zip": {
+      "mime": "application/zip",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-4298b6ee445cb724c397",
+          "kind": "vendor",
+          "mime": "application/zip",
+          "bytes": 2423989,
+          "sha256": "4298b6ee445cb724c3973437da47789752b9e6ff4e26619026b283ec801fc46b",
+          "publicPath": "public/font-adjustment-local/vendor/pyodide/python_stdlib.zip"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/pyodide/pyodide-lock.json": {
+      "mime": "application/json; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-3256ffc76388de0e37f4",
+          "kind": "vendor",
+          "mime": "application/json; charset=utf-8",
+          "bytes": 120010,
+          "sha256": "3256ffc76388de0e37f4b34d42ab484268d1afc675179ff97b2a5bb14f84ccac",
+          "publicPath": "public/font-adjustment-local/vendor/pyodide/pyodide-lock.json"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/pyodide/brotli-1.2.0-cp313-cp313-pyodide_2025_0_wasm32.whl": {
+      "mime": "application/zip",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-5ab0f27efecb1504448b",
+          "kind": "vendor",
+          "mime": "application/zip",
+          "bytes": 309549,
+          "sha256": "5ab0f27efecb1504448bed4e78bc617fe61bdb8d7eac33dcf611e3712324161c",
+          "publicPath": "public/font-adjustment-local/vendor/pyodide/brotli-1.2.0-cp313-cp313-pyodide_2025_0_wasm32.whl"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/pyodide/fonttools-4.56.0-py3-none-any.whl": {
+      "mime": "application/zip",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-9d6518c8ad4d88019bc7",
+          "kind": "vendor",
+          "mime": "application/zip",
+          "bytes": 1089800,
+          "sha256": "9d6518c8ad4d88019bc72045108eca154301014215222408aa047cf4955c726d",
+          "publicPath": "public/font-adjustment-local/vendor/pyodide/fonttools-4.56.0-py3-none-any.whl"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-7baaef05dcb6a154199a",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 103019,
+          "sha256": "7baaef05dcb6a154199a295945eeef5e1cb0c822b9e64f7ac614d67b749f1195",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "1kQGxma3W7mrq3ho4zCnpSOqEsXSaZuGR3MN7V6/rza+BBW3W6HYZgO0QChtvQQz9aJ1/HuuQ8NwVQa8DjNwLw=="
+  }
+}

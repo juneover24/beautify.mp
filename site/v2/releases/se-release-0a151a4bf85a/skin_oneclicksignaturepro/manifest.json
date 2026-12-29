@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-0a151a4bf85a",
+  "toolKey": "skin_oneclicksignaturepro",
+  "createdAt": "2026-12-29T04:51:30.540Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "skin-oneclicksignaturepro/index.html",
+    "styles": [
+      "skin-oneclicksignaturepro/styles.css"
+    ],
+    "scripts": [
+      "font-adjustment-local/vendor/jweixin-1.6.0.js",
+      "skin-oneclicksignaturepro/app.js"
+    ],
+    "workers": []
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-0a151a4bf85a:skin_oneclicksignaturepro",
+      "wrappedKey": "pUyNuAv8CstKKHzErHWOa23hMpNJGSTj49vvaBxOL9Yi1TeFbG25/hbZIZLFiEnIzUmYNOKVqJsVV5JxgSXrNLEG9y89icm/rH/N0R83V+U5CScEOgqxgxU5pAbXBwiOCGQz1jd/XKSALchZMfAoST+3dAQAtdkc2JNwft01CVjxosLZKwp9qaaZrlnVxRps4i1EJmG2GghJfbx5GUJpmB9EDcpaER/J2Jczm7SHhXOHiRE9el0ZIq7pTRSkpoBHyVcgrI/cMQI3v/X5ytqpcOWRorBuOI08Zyu+sAuniCpzyHaxFzVYb3sOrYrzEh477r650YTh9bkjKHAt2QEMevaeerfYRnMCXW6DUBQ9+ZZL3KyB4/C3L6StNlkpCm+U23AZkl3uL6gfnuWHCp6iebcmaBCwDZVz9e79BHGRe9w1F/Ow1nh5B8FrVzqDGUL/cHsOmpwSe/Wh4iXgJR13eYUpmqh26pr4uMbYLud3Nl74qf6LcX/MtzBdyO4cRV0L"
+    }
+  ],
+  "routes": {
+    "skin-oneclicksignaturepro/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-36b4d3210a2daf4539ee",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 10741,
+          "sha256": "36b4d3210a2daf4539eeeea40c9c0d77ec5304f906eeb4dd399a0acf8004c327",
+          "cipherPath": "cipher/b0e41c5f2cb403bca8fab85150f9f75946a9730645b20b0cbbf807767063fd42.bin",
+          "cipherSha256": "b0e41c5f2cb403bca8fab85150f9f75946a9730645b20b0cbbf807767063fd42",
+          "iv": "qtbiGooHGZGGohMh",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "skin-oneclicksignaturepro/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-84d0022fae7e311ba561",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 7017,
+          "sha256": "84d0022fae7e311ba561abce2e86b7307082b2409245ec468908cbf196175446",
+          "cipherPath": "cipher/2b40da74b90253da67b3dd9e1f20b946d5b1374092fbb3d3f4a5dc676b746a0a.bin",
+          "cipherSha256": "2b40da74b90253da67b3dd9e1f20b946d5b1374092fbb3d3f4a5dc676b746a0a",
+          "iv": "MrRzCCRRNhSL3xhf",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "skin-oneclicksignaturepro/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-18287f2c85772517895a",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 48106,
+          "sha256": "18287f2c85772517895a290a3645dceca673bd2272d1a3bc96d372e27ffa41cd",
+          "cipherPath": "cipher/68f41170c986558f053d02a4071bb364b0b8a6d43d5a35403f6b00c630c45228.bin",
+          "cipherSha256": "68f41170c986558f053d02a4071bb364b0b8a6d43d5a35403f6b00c630c45228",
+          "iv": "GfgRfnZoPM0hNeYw",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/jweixin-1.6.0.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-0f17c4f7daf51a49a962",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12938,
+          "sha256": "0f17c4f7daf51a49a9627714ad2da6c037352442699ba8ceca68b7c6dc0b1dba",
+          "publicPath": "public/font-adjustment-local/vendor/jweixin-1.6.0.js"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-583521c4df464431e6b6",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 105102,
+          "sha256": "583521c4df464431e6b632d4b7f9bbf51c0d89cae93b11cb3f0e1c7ac50d52c1",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "1Mq/0AqHj/mSbA4iMSiJFmyK/RKAWLA/S9f+ju5X/xFsLjS39I7RP0JmK/RLfcy9Ymr3paitbBmspvTgZ7j0DQ=="
+  }
+}

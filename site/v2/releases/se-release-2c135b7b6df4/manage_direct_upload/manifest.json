@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-2c135b7b6df4",
+  "toolKey": "manage_direct_upload",
+  "createdAt": "2026-12-30T05:33:05.673Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "manage-direct-upload/index.html",
+    "styles": [],
+    "scripts": [
+      "fetch-522-retry.js",
+      "font-adjustment-local/vendor/jweixin-1.6.0.js",
+      "jszip.min.js",
+      "spark-md5.min.js",
+      "manage-direct-upload/app.js"
+    ],
+    "workers": []
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-2c135b7b6df4:manage_direct_upload",
+      "wrappedKey": "cSB8+k3IWtufCoxXiY/q8GcPsQ5yELSD68u9099sLRHA+7qKUiBcvQSN1Hw5ZXElW93aOZYfWPNSVy7aZNhrtcRiRKgl6xPjO/3TUJYXqv1YtYE1fe6az+nqS98A4TduiLVr/37VEx1lpeIRjnQzD6d+t+d5q72oDo6OoWSBhrWuMWAzMHEJoSaFTrr6BHoH5RMRjSz0YHZ2uATMrRTxl5rpHdo+lJjy+vCaNzytKWguiVb1fDw9BH6bLbFw3bWo4CjV95HaN8XNf8YLguQDXM1nZi0z9NjM7UqUbeYFekGT4thORLMqmfGMJuSTnW6HwHV46u4a2wstoQhM0Scoc3Su0NhS6UQ3LYCFv6/LIOCRQ34kgA9q1Vyt7ked63nygNOO9UV9ArIeVSVURdWThD00isYLpwo4st5Iuw52Z+RDYAcf6CAcUrgH1wP3hlKFz2PM2ktqv868qCUSIf2Qe2vuz5xd8l+3j25nVE7FfuBgj23tBnMWRWAzwKUOWj1x"
+    }
+  ],
+  "routes": {
+    "fetch-522-retry.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-410b453e32b62bb60609",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 5641,
+          "sha256": "410b453e32b62bb606096b6f6646a2463235c7dd9345df7034732782ade9013e",
+          "cipherPath": "cipher/062506994143264617af124d1a1b8c330f1037b33bf15b8499b5541f66f7f790.bin",
+          "cipherSha256": "062506994143264617af124d1a1b8c330f1037b33bf15b8499b5541f66f7f790",
+          "iv": "P/r8RMl/pLbSvLFb",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "manage-direct-upload/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-f5b51e41dc448b6fefe1",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 5818,
+          "sha256": "f5b51e41dc448b6fefe1427568ce44e68112f5e9d026f642539ea0e58f0bc152",
+          "cipherPath": "cipher/33fed13d104565a805016e5c24b8aed252a0acd645fbf77f3b3558fe98e3cc32.bin",
+          "cipherSha256": "33fed13d104565a805016e5c24b8aed252a0acd645fbf77f3b3558fe98e3cc32",
+          "iv": "1KhgDwIugIUZzagO",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "manage-direct-upload/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-c2da9d3e9a7b9627e0cd",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 207925,
+          "sha256": "c2da9d3e9a7b9627e0cd4abff903e1022828b24614e1b23e4d33ab44945e3ad0",
+          "cipherPath": "cipher/b3d85164bf86e85ee5064928ce7caa812e0465b99c7cbbfb5bf7cdba08c02565.bin",
+          "cipherSha256": "b3d85164bf86e85ee5064928ce7caa812e0465b99c7cbbfb5bf7cdba08c02565",
+          "iv": "sPwpKxng7aj7XRBW",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "jszip.min.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-4ec9ea24a3271fcc2803",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 97653,
+          "sha256": "4ec9ea24a3271fcc28035e922116d170ffd83bbf265a82a45e2d2a399b055181",
+          "publicPath": "public/jszip.min.js"
+        }
+      ]
+    },
+    "spark-md5.min.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-3e97e82939197c7ca4e3",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 10293,
+          "sha256": "3e97e82939197c7ca4e34c7c1db61309fb0390ed077ae819f79c380563c9d0c3",
+          "publicPath": "public/spark-md5.min.js"
+        }
+      ]
+    },
+    "font-adjustment-local/vendor/jweixin-1.6.0.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-0f17c4f7daf51a49a962",
+          "kind": "vendor",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 12938,
+          "sha256": "0f17c4f7daf51a49a9627714ad2da6c037352442699ba8ceca68b7c6dc0b1dba",
+          "publicPath": "public/font-adjustment-local/vendor/jweixin-1.6.0.js"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-583521c4df464431e6b6",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 105102,
+          "sha256": "583521c4df464431e6b632d4b7f9bbf51c0d89cae93b11cb3f0e1c7ac50d52c1",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "pFxxm3i1OtJuihUfIAIoWq1AFSGeoNrL6o/rCSHeljxpSWb7FEMALMQtpzknuihLpOi7Z+xTLSyxstNkyDRVeQ=="
+  }
+}

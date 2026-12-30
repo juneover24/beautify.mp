@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "releaseId": "se-release-139ec46f3aac",
+  "toolKey": "sound_package_maker",
+  "createdAt": "2026-12-30T04:21:27.998Z",
+  "enc": "A256GCM",
+  "aad": {
+    "version": 2,
+    "fields": [
+      "releaseId",
+      "toolKey",
+      "logicalPath",
+      "part.id",
+      "part.kind",
+      "part.mime",
+      "part.bytes",
+      "part.sha256"
+    ]
+  },
+  "entry": {
+    "html": "sound-package-maker/index.html",
+    "styles": [
+      "sound-package-maker/styles.css"
+    ],
+    "scripts": [
+      "sound-package-maker/app.js"
+    ],
+    "workers": []
+  },
+  "recipients": [
+    {
+      "kid": "cloudflare-primary",
+      "alg": "RSA-OAEP-256",
+      "label": "beautify.mp:v2:se-release-139ec46f3aac:sound_package_maker",
+      "wrappedKey": "GDNj4C+rDD82Zo8ZdRXH+9DzZ2nlOMHjkBD0zKpK5iBwduE6Q45rM5Bxx9BS9wU1zGdqQStu5tzHgE0KWRxK8e9l2OphWSoHLvyh+J3KYfduGa28JRcv4Srz+UWaE8Je/41mDq57C/vM/CxiDwcUJJtRw+mfwsDo6yodwbPGD9RzyK4/m+HOktjYuxZSmLuSI00PWlzl1aSwOMhMj9KR34/TnBPn3p90CARPhp7p/kaS0sp86n3n7G/32TtS+/0ejMljwNsjQ4Dlwp3KSOlEO/FkJIop8pcBlqjS0yq0N9FOAqi5uKaCyaNGvB9VNk9fOM1ACKBQcaYY8nPrJkiaPhEpfU91te9chCu/YDdyj1LxOsYYClUmjDkKEyVL0sDvyzsnOGPuXjQWSkNu4LBDiMWLeRcYZpqkvehMX7Pm4tj7wwMFfGuEcpwg91gK3IiioH+QKHH9rQ9kV8lIQagdZOr0IjK2y74ce6BBaNZI1n89fVw4eD6EO/3mFIqqUUzZ"
+    }
+  ],
+  "routes": {
+    "sound-package-maker/index.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-944cab3e70dde777f564",
+          "kind": "owned",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 12098,
+          "sha256": "944cab3e70dde777f5645714eb5f045b4e65e5061cc0208b933036e352924dd9",
+          "cipherPath": "cipher/c0cbb52467a5eedc90392e59157fc69a8d228823a1c575a8b746769fcab4e0aa.bin",
+          "cipherSha256": "c0cbb52467a5eedc90392e59157fc69a8d228823a1c575a8b746769fcab4e0aa",
+          "iv": "C6tEHZNP+gW0uLMg",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "sound-package-maker/styles.css": {
+      "mime": "text/css; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-8b28cf6ebff99f1e5abf",
+          "kind": "owned",
+          "mime": "text/css; charset=utf-8",
+          "bytes": 14981,
+          "sha256": "8b28cf6ebff99f1e5abf0973d08fa2834e4418ea031e5aa55073142ac08797c3",
+          "cipherPath": "cipher/07d4f0e2d263351bf3c38688a39e22e00ccc75bbe6b4cdcae5e51a3e27d49ff5.bin",
+          "cipherSha256": "07d4f0e2d263351bf3c38688a39e22e00ccc75bbe6b4cdcae5e51a3e27d49ff5",
+          "iv": "dw5JrEX/btOvZobL",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "sound-package-maker/app.js": {
+      "mime": "text/javascript; charset=utf-8",
+      "cacheMode": "no-store",
+      "parts": [
+        {
+          "id": "asset-7e15ffbf38934043e275",
+          "kind": "owned",
+          "mime": "text/javascript; charset=utf-8",
+          "bytes": 51695,
+          "sha256": "7e15ffbf38934043e275c8816d9e2d1ca7472ed7f0f8203eeaff743cea63ce22",
+          "cipherPath": "cipher/1c50c0e8fe85dfce436584b6895790a39caf875048428388baee46d5c1e2c30b.bin",
+          "cipherSha256": "1c50c0e8fe85dfce436584b6895790a39caf875048428388baee46d5c1e2c30b",
+          "iv": "4IAGVWCebQ8mlq2e",
+          "aadVersion": 2
+        }
+      ]
+    },
+    "sound-package-maker/vendor/THIRD_PARTY_NOTICES.md": {
+      "mime": "text/markdown; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-525ce716c25544eddcde",
+          "kind": "vendor",
+          "mime": "text/markdown; charset=utf-8",
+          "bytes": 322,
+          "sha256": "525ce716c25544eddcdef2db8228a3124e34a0d663378da3fcefb0e032d2ab79",
+          "publicPath": "public/sound-package-maker/vendor/THIRD_PARTY_NOTICES.md"
+        }
+      ]
+    },
+    "loader/loader.html": {
+      "mime": "text/html; charset=utf-8",
+      "cacheMode": "immutable",
+      "parts": [
+        {
+          "id": "asset-583521c4df464431e6b6",
+          "kind": "vendor",
+          "mime": "text/html; charset=utf-8",
+          "bytes": 105102,
+          "sha256": "583521c4df464431e6b632d4b7f9bbf51c0d89cae93b11cb3f0e1c7ac50d52c1",
+          "publicPath": "public/loader/loader.html"
+        }
+      ]
+    }
+  },
+  "signature": {
+    "kid": "beautify-mp-manifest-v1",
+    "alg": "ES256",
+    "value": "KtcWgQxCbnxEFjrDaol3r3mix0VH4jf7OOAwVjRAsoMMQcW4+C9u7Vwfxc7VQlgmDMGliPLWDCWdOh7bxPBfFQ=="
+  }
+}
